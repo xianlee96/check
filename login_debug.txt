@@ -1,0 +1,7 @@
+[2026-12-19 23:03:48] t status=error account=a@b.com
+  detail: boom
+  raw: '{raw}'
+
+[2026-12-19 23:03:48] t status=waf account=c@d.com
+  raw: '<html>'
+
